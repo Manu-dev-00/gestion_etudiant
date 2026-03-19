@@ -1,0 +1,22 @@
+.pagehead {
+    background: #36c829;
+    padding: 50px;
+    letter-spacing: 2px;
+    text-align: center;
+    color:rgb(251, 252, 252);
+    font-weight: 500px;
+}
+
+.conteneur {
+    margin: 20px;
+}
+body{
+    /* background-image: url('IMG-20230707-WA0006.jpg');
+    background-repeat:  no-repeat;
+    background-size: cover; */
+}
+
+h4 {
+    color: rgb(18, 234, 58);
+    text-align: center;
+}
